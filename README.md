@@ -238,6 +238,16 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 - [ChatGPT Enterprise for California government agencies](https://iacompa.com/news/openai-chatgpt-enterprise-california-government-agreement)
 - [ChatGPT Enterprise para las agencias gubernamentales de California](https://iacompa.com/es/noticias/openai-chatgpt-enterprise-california-government-agreement)
 
+- [Anthropic and Intuit put QuickBooks in Claude](https://iacompa.com/news/anthropic-intuit-quickbooks-claude-plugin-bookkeeping)
+- [Anthropic e Intuit integran QuickBooks en Claude](https://iacompa.com/es/noticias/anthropic-intuit-quickbooks-claude-plugin-bookkeeping)
+- [Microsoft AI Safety Can't Wait asks Congress for AI safety legislation](https://iacompa.com/news/microsoft-ai-safety-cant-wait-congress-legislation)
+- [Microsoft: la seguridad de la IA no puede esperar, insta al Congreso a legislar](https://iacompa.com/es/noticias/microsoft-ai-safety-cant-wait-congress-legislation)
+- [Google DeepMind's Nano Banana 3 image model with precise editing](https://iacompa.com/news/google-nano-banana-3-image-model-precise-editing)
+- [Nano Banana 3 de Google DeepMind, modelo de imagen con edición precisa](https://iacompa.com/es/noticias/google-nano-banana-3-image-model-precise-editing)
+- [Meta Muse Ember 1.1 agent model with a price cut](https://iacompa.com/news/meta-muse-ember-1-1-agent-model-price-cut)
+- [Meta Muse Ember 1.1, modelo agente con rebaja de precio](https://iacompa.com/es/noticias/meta-muse-ember-1-1-agent-model-price-cut)
+- [NVIDIA security update fixes 19 flaws including critical CVE-2026-24224](https://iacompa.com/news/nvidia-security-update-cuda-quantum-nemoclaw-cve-2026-24224)
+- [La actualización de seguridad de NVIDIA corrige 19 fallas, incluido el crítico CVE-2026-24224](https://iacompa.com/es/noticias/nvidia-security-update-cuda-quantum-nemoclaw-cve-2026-24224)
 ## Work with IA Compa
 
 - [Contact IA Compa](https://iacompa.com/contact) — EN · [ES](https://iacompa.com/es/contacto)
