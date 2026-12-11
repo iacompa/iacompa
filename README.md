@@ -53,6 +53,10 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Google DeepMind releases AlphaFold Kinome, predicting how kinases switch proteins on and off across six species](https://iacompa.com/news/google-deepmind-alphafold-kinome-kinase-predictions)
+- [Google DeepMind lanza AlphaFold Kinome, que predice cómo las quinasas activan y desactivan proteínas en seis especies](https://iacompa.com/es/noticias/google-deepmind-alphafold-kinome-kinase-predictions)
+- [GitHub Copilot app adds Word, Excel and PowerPoint files in a canvas beside the chat, in public preview](https://iacompa.com/news/github-copilot-app-word-excel-powerpoint-files)
+- [La app de GitHub Copilot añade archivos de Word, Excel y PowerPoint en un lienzo junto al chat, en vista previa pública](https://iacompa.com/es/noticias/github-copilot-app-word-excel-powerpoint-files)
 - [NVIDIA open-sources the Nemotron 3.5 Parse training datasets and fine-tuning recipe for document parsing](https://iacompa.com/news/nvidia-nemotron-3-5-parse-open-datasets-fine-tuning-recipe)
 - [Sakana AI releases Sakana Namazu Small, a 30B reasoning model for on-premises document and web research](https://iacompa.com/news/sakana-namazu-small-30b-reasoning-model-on-premises)
 - [NVIDIA publica en abierto los datos de entrenamiento de Nemotron 3.5 Parse y su receta de ajuste fino (ES)](https://iacompa.com/es/noticias/nvidia-nemotron-3-5-parse-open-datasets-fine-tuning-recipe)
