@@ -53,6 +53,10 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [OpenAI launches GPT-6.3 Astra: flagship model with native audio and video perception and persistent mode, at unchanged $8/$40 API prices](https://iacompa.com/news/openai-gpt-6-3-astra)
+- [OpenAI lanza GPT-6.3 Astra: modelo insignia con percepción nativa de audio y video y modo persistente, precios de API sin cambios: $8/$40](https://iacompa.com/es/noticias/openai-gpt-6-3-astra)
+- [Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text, 37% cheaper, up to 8 hours of audio](https://iacompa.com/news/google-gemini-transcribe-1-speech-to-text-pricing)
+- [Google lanza Gemini Transcribe 1 y Gemini Transcribe Live 1, voz a texto un 37% más barato y hasta 8 horas de audio](https://iacompa.com/es/noticias/google-gemini-transcribe-1-speech-to-text-pricing)
 - [Google DeepMind releases AlphaFold Kinome, predicting how kinases switch proteins on and off across six species](https://iacompa.com/news/google-deepmind-alphafold-kinome-kinase-predictions)
 - [Google DeepMind lanza AlphaFold Kinome, que predice cómo las quinasas activan y desactivan proteínas en seis especies](https://iacompa.com/es/noticias/google-deepmind-alphafold-kinome-kinase-predictions)
 - [GitHub Copilot app adds Word, Excel and PowerPoint files in a canvas beside the chat, in public preview](https://iacompa.com/news/github-copilot-app-word-excel-powerpoint-files)
