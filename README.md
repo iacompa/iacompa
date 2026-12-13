@@ -53,6 +53,12 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Databricks Instructed-Retriever-2 brings frontier-quality enterprise search to Genie Agents](https://iacompa.com/news/databricks-instructed-retriever-2-enterprise-search-genie-agents)
+- [Databricks Instructed-Retriever-2 lleva la búsqueda empresarial de calidad frontera a Genie Agents](https://iacompa.com/es/noticias/databricks-instructed-retriever-2-enterprise-search-genie-agents)
+- [Thinking Machines Lab releases Inkling 2 Mini Base open weights for fine-tuning and research](https://iacompa.com/news/thinking-machines-inkling-2-mini-base-open-weights)
+- [Thinking Machines Lab lanza los pesos abiertos de Inkling 2 Mini Base para ajuste fino e investigación](https://iacompa.com/es/noticias/thinking-machines-inkling-2-mini-base-open-weights)
+- [Google Gemini 4 prompt caching: cache writes cost 1.25x the input rate from January 12, 2027](https://iacompa.com/news/google-gemini-4-prompt-caching-cache-write-pricing)
+- [Caché de prompts de Google Gemini 4: las escrituras de caché costarán 1.25x la tarifa de entrada desde el 12 de enero de 2027](https://iacompa.com/es/noticias/google-gemini-4-prompt-caching-cache-write-pricing)
 - [OpenAI launches GPT-6.3 Astra: flagship model with native audio and video perception and persistent mode, at unchanged $8/$40 API prices](https://iacompa.com/news/openai-gpt-6-3-astra)
 - [OpenAI lanza GPT-6.3 Astra: modelo insignia con percepción nativa de audio y video y modo persistente, precios de API sin cambios: $8/$40](https://iacompa.com/es/noticias/openai-gpt-6-3-astra)
 - [Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 speech-to-text, 37% cheaper, up to 8 hours of audio](https://iacompa.com/news/google-gemini-transcribe-1-speech-to-text-pricing)
