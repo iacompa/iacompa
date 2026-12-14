@@ -53,6 +53,8 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Anthropic-utils and claude-utils: malicious PyPI packages shadow the Anthropic SDK and steal Anthropic API keys](https://iacompa.com/news/anthropic-anthropic-utils-claude-utils-pypi-malicious-packages)
+- [Anthropic-utils y claude-utils: paquetes maliciosos de PyPI que suplantan el SDK de Anthropic y roban claves API de Anthropic](https://iacompa.com/es/noticias/anthropic-anthropic-utils-claude-utils-pypi-malicious-packages)
 - [Databricks Instructed-Retriever-2 brings frontier-quality enterprise search to Genie Agents](https://iacompa.com/news/databricks-instructed-retriever-2-enterprise-search-genie-agents)
 - [Databricks Instructed-Retriever-2 lleva la búsqueda empresarial de calidad frontera a Genie Agents](https://iacompa.com/es/noticias/databricks-instructed-retriever-2-enterprise-search-genie-agents)
 - [Thinking Machines Lab releases Inkling 2 Mini Base open weights for fine-tuning and research](https://iacompa.com/news/thinking-machines-inkling-2-mini-base-open-weights)
