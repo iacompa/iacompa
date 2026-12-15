@@ -53,6 +53,10 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Google launches the new Gemini agent, a proactive personal assistant in the Gemini app](https://iacompa.com/news/google-gemini-agent-proactive-personal-assistant)
+- [Google lanza el nuevo agente Gemini, un asistente personal proactivo en la app Gemini](https://iacompa.com/es/noticias/google-gemini-agent-proactive-personal-assistant)
+- [DeepSeek V4.1 Flash 1214: open-weights MIT model jumps to 61.1 on Terminal-Bench 4.1 and 83.3 on OSWorld V2.1](https://iacompa.com/news/deepseek-v4-1-flash-1214-open-weights-computer-use)
+- [DeepSeek V4.1 Flash 1214: el modelo abierto con licencia MIT sube a 61.1 en Terminal-Bench 4.1 y 83.3 en OSWorld V2.1](https://iacompa.com/es/noticias/deepseek-v4-1-flash-1214-open-weights-computer-use)
 - [Anthropic-utils and claude-utils: malicious PyPI packages shadow the Anthropic SDK and steal Anthropic API keys](https://iacompa.com/news/anthropic-anthropic-utils-claude-utils-pypi-malicious-packages)
 - [Anthropic-utils y claude-utils: paquetes maliciosos de PyPI que suplantan el SDK de Anthropic y roban claves API de Anthropic](https://iacompa.com/es/noticias/anthropic-anthropic-utils-claude-utils-pypi-malicious-packages)
 - [Databricks Instructed-Retriever-2 brings frontier-quality enterprise search to Genie Agents](https://iacompa.com/news/databricks-instructed-retriever-2-enterprise-search-genie-agents)
