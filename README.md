@@ -53,6 +53,14 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Claude Opus 5.6 benchmarks and price: Anthropic's model tops the Intelligence Index at 65, still $4/$20 per million tokens](https://iacompa.com/news/anthropic-claude-opus-5-6-benchmarks-price-coding)
+- [Benchmarks y precio de Claude Opus 5.6: el modelo de Anthropic lidera el Intelligence Index con 65 y mantiene $4/$20 por millón de tokens](https://iacompa.com/es/noticias/anthropic-claude-opus-5-6-benchmarks-price-coding)
+- [Claude Sonnet 5.6: Anthropic's $2/$10 model is now the free plan default, scoring 59 on the Intelligence Index](https://iacompa.com/news/anthropic-claude-sonnet-5-6-free-plan-default-price-benchmarks)
+- [Claude Sonnet 5.6: el modelo de Anthropic de $2/$10 ya es el predeterminado del plan gratuito y logra 59 en el Intelligence Index](https://iacompa.com/es/noticias/anthropic-claude-sonnet-5-6-free-plan-default-price-benchmarks)
+- [OpenAI GPT-6.2 Cyber: OpenAI's strongest cybersecurity model arrives through Daybreak, with wider cyber-critical access](https://iacompa.com/news/openai-gpt-6-2-cyber-daybreak)
+- [OpenAI GPT-6.2 Cyber: el modelo de ciberseguridad más fuerte de OpenAI llega mediante Daybreak, con acceso cyber-critical más amplio](https://iacompa.com/es/noticias/openai-gpt-6-2-cyber-daybreak)
+- [Meta Muse Network: your Muse agent now coordinates with trusted contacts' Muses, and Shared Spaces open to collaborators](https://iacompa.com/news/meta-muse-network-shared-spaces)
+- [Meta Muse Network: tu agente Muse ahora se coordina con los Muse de tus contactos de confianza, y Shared Spaces se abre a colaboradores](https://iacompa.com/es/noticias/meta-muse-network-shared-spaces)
 - [Shopify Shell: Shopify Labs' AI agents build custom software for any business, included with every Shopify plan](https://iacompa.com/news/shopify-shell-ai-agents-custom-software)
 - [Shopify Shell: los agentes de IA de Shopify Labs crean software a medida para cualquier negocio, incluido en todos los planes de Shopify](https://iacompa.com/es/noticias/shopify-shell-ai-agents-custom-software)
 - [JFrog LeaderboardCoup: about 9,100 malicious agent skills flood skills.sh and drop a Windows infostealer](https://iacompa.com/news/jfrog-leaderboardcoup-skills-sh-malicious-skills-windows-infostealer)
