@@ -53,6 +53,20 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [OpenAI GPT-Live-1.2 brings full-duplex video to ChatGPT Voice: listen, speak and see at the same time](https://iacompa.com/news/openai-gpt-live-1-2-full-duplex-video)
+- [OpenAI GPT-Live-1.2 lleva el video full-duplex a ChatGPT Voice: escuchar, hablar y ver al mismo tiempo](https://iacompa.com/es/noticias/openai-gpt-live-1-2-full-duplex-video)
+- [Google Gemini Helium replaces Gemini 4 Hydrogen at the same $1.50/$7.50 price, with five thinking levels](https://iacompa.com/news/google-gemini-helium-high-volume-workloads-parallel-subagents)
+- [Google Gemini Helium reemplaza a Gemini 4 Hydrogen al mismo precio de $1.50/$7.50, con cinco niveles de razonamiento](https://iacompa.com/es/noticias/google-gemini-helium-high-volume-workloads-parallel-subagents)
+- [LiteLLM proxy: critical advisories GHSA-6g5v-v6mm-qqfv (CVSS 9.9) and GHSA-pr9m-xfj5-j534 (CVSS 9.8) — upgrade and rotate keys](https://iacompa.com/news/litellm-proxy-critical-advisories-credential-exposure-admin-takeover)
+- [Proxy LiteLLM: avisos críticos GHSA-6g5v-v6mm-qqfv (CVSS 9.9) y GHSA-pr9m-xfj5-j534 (CVSS 9.8): actualiza y rota las claves](https://iacompa.com/es/noticias/litellm-proxy-critical-advisories-credential-exposure-admin-takeover)
+- [Meta Muse Glimmer 1.5: 30B open-weights model for local agentic coding on a single consumer GPU](https://iacompa.com/news/meta-muse-glimmer-1-5-open-weights-local-agent-model)
+- [Meta Muse Glimmer 1.5: modelo abierto de 30B para agentes de código locales en una sola GPU de consumo](https://iacompa.com/es/noticias/meta-muse-glimmer-1-5-open-weights-local-agent-model)
+- [Anthropic Claude safeguards: pretraining research will be blocked on the next Opus model](https://iacompa.com/news/anthropic-claude-pretraining-research-safeguards-next-opus)
+- [Salvaguardas de Anthropic Claude: la investigación de preentrenamiento se bloqueará en el próximo modelo Opus](https://iacompa.com/es/noticias/anthropic-claude-pretraining-research-safeguards-next-opus)
+- [OpenAI Voyager opens GPT-Ada to select partners: a frontier model that designed a 64-bit RISC-V CPU core from scratch](https://iacompa.com/news/openai-voyager-gpt-ada-frontier-model-program)
+- [OpenAI Voyager abre GPT-Ada a socios seleccionados: un modelo de frontera que diseñó desde cero un núcleo de CPU RISC-V de 64 bits](https://iacompa.com/es/noticias/openai-voyager-gpt-ada-frontier-model-program)
+- [Pydantic Logfire: two critical message-template-injection advisories (CVSS 9.2) in the MCP and logging integrations — upgrade to 6.0.1](https://iacompa.com/news/pydantic-logfire-critical-message-template-injection-mcp-logging)
+- [Pydantic Logfire: dos avisos críticos de inyección de plantillas (CVSS 9.2) en MCP y logging: actualiza a 6.0.1](https://iacompa.com/es/noticias/pydantic-logfire-critical-message-template-injection-mcp-logging)
 - [SGLang CVE-2026-15976: critical remote code execution in model loading — upgrade to SGLang 0.5.23](https://iacompa.com/news/sglang-critical-rce-torch-load-fallback)
 - [SGLang CVE-2026-15976: ejecución remota de código crítica al cargar modelos — actualiza a SGLang 0.5.23](https://iacompa.com/es/noticias/sglang-critical-rce-torch-load-fallback)
 - [ElevenLabs Voice Design v4 builds a voice from a text description, with regional accents and voice remixing](https://iacompa.com/news/elevenlabs-voice-design-v4-voice-creation)
