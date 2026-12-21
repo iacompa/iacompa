@@ -53,6 +53,10 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Shopify Shell: Shopify Labs' AI agents build custom software for any business, included with every Shopify plan](https://iacompa.com/news/shopify-shell-ai-agents-custom-software)
+- [Shopify Shell: los agentes de IA de Shopify Labs crean software a medida para cualquier negocio, incluido en todos los planes de Shopify](https://iacompa.com/es/noticias/shopify-shell-ai-agents-custom-software)
+- [JFrog LeaderboardCoup: about 9,100 malicious agent skills flood skills.sh and drop a Windows infostealer](https://iacompa.com/news/jfrog-leaderboardcoup-skills-sh-malicious-skills-windows-infostealer)
+- [LeaderboardCoup de JFrog: unas 9.100 skills de agentes maliciosas inundan skills.sh y sueltan un infostealer para Windows](https://iacompa.com/es/noticias/jfrog-leaderboardcoup-skills-sh-malicious-skills-windows-infostealer)
 - [OpenAI GPT-Live-1.2 brings full-duplex video to ChatGPT Voice: listen, speak and see at the same time](https://iacompa.com/news/openai-gpt-live-1-2-full-duplex-video)
 - [OpenAI GPT-Live-1.2 lleva el video full-duplex a ChatGPT Voice: escuchar, hablar y ver al mismo tiempo](https://iacompa.com/es/noticias/openai-gpt-live-1-2-full-duplex-video)
 - [Google Gemini Helium replaces Gemini 4 Hydrogen at the same $1.50/$7.50 price, with five thinking levels](https://iacompa.com/news/google-gemini-helium-high-volume-workloads-parallel-subagents)
