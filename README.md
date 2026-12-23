@@ -53,6 +53,16 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Moonshot AI launches Kimi K3.2 Flash, a faster, cheaper model with a 1M-token context and image and video input](https://iacompa.com/news/moonshot-kimi-k3-2-flash-1m-context)
+- [Moonshot AI lanza Kimi K3.2 Flash, un modelo más rápido y barato con contexto de 1M de tokens y entrada de imagen y video](https://iacompa.com/es/noticias/moonshot-kimi-k3-2-flash-1m-context)
+- [OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra and Company Screeners](https://iacompa.com/news/openai-chatgpt-financial-services-gpt-6-3-astra)
+- [OpenAI actualiza ChatGPT for Financial Services con GPT-6.3 Astra y Company Screeners](https://iacompa.com/es/noticias/openai-chatgpt-financial-services-gpt-6-3-astra)
+- [Mistral AI Voxtral 3.1: four audio models for transcription and text-to-speech enter public preview, from $0.0035 a minute](https://iacompa.com/news/mistral-voxtral-3-1-transcription-text-to-speech)
+- [Mistral AI Voxtral 3.1: cuatro modelos de audio para transcripción y texto a voz entran en vista previa pública, desde $0.0035 por minuto](https://iacompa.com/es/noticias/mistral-voxtral-3-1-transcription-text-to-speech)
+- [Suno Studio 2.1 adds Vocal Tune, one-click Actions and Video Tracks for Premier and Platinum users](https://iacompa.com/news/suno-studio-2-1-vocal-tune-actions-video-tracks)
+- [Suno Studio 2.1 añade Vocal Tune, Actions con un clic y Video Tracks para usuarios Premier y Platinum](https://iacompa.com/es/noticias/suno-studio-2-1-vocal-tune-actions-video-tracks)
+- [Google Antigravity Mobile: native Android and iOS app lets you steer and approve coding agents from your phone](https://iacompa.com/news/google-antigravity-mobile-android-ios-coding-agents)
+- [Google Antigravity Mobile: la app nativa para Android e iOS permite dirigir y aprobar agentes de código desde el teléfono](https://iacompa.com/es/noticias/google-antigravity-mobile-android-ios-coding-agents)
 - [Claude Opus 5.6 benchmarks and price: Anthropic's model tops the Intelligence Index at 65, still $4/$20 per million tokens](https://iacompa.com/news/anthropic-claude-opus-5-6-benchmarks-price-coding)
 - [Benchmarks y precio de Claude Opus 5.6: el modelo de Anthropic lidera el Intelligence Index con 65 y mantiene $4/$20 por millón de tokens](https://iacompa.com/es/noticias/anthropic-claude-opus-5-6-benchmarks-price-coding)
 - [Claude Sonnet 5.6: Anthropic's $2/$10 model is now the free plan default, scoring 59 on the Intelligence Index](https://iacompa.com/news/anthropic-claude-sonnet-5-6-free-plan-default-price-benchmarks)
