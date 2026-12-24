@@ -53,6 +53,10 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Tencent releases Hy4.1 flash open weights: a 220B MoE model with 12B active parameters and a 1M-token context](https://iacompa.com/news/tencent-hy4-1-flash-open-weights-1m-context)
+- [Tencent publica los pesos abiertos de Hy4.1 flash: un modelo MoE de 220B con 12B de parámetros activos y contexto de 1M de tokens](https://iacompa.com/es/noticias/tencent-hy4-1-flash-open-weights-1m-context)
+- [Artificial Analysis DeepRSI v1.1: Claude Opus 5.6 leads the 48-hour agent benchmark at 1,987 Elo](https://iacompa.com/news/artificial-analysis-deeprsi-v1-1-agent-benchmark)
+- [DeepRSI v1.1 de Artificial Analysis: Claude Opus 5.6 lidera el benchmark de agentes de 48 horas con 1.987 Elo](https://iacompa.com/es/noticias/artificial-analysis-deeprsi-v1-1-agent-benchmark)
 - [OpenAI adds prebuilt agents to the Agents API beta: code review, CI diagnosis and security review](https://iacompa.com/news/openai-agents-api-prebuilt-agents-code-review-ci-security)
 - [OpenAI añade agentes preconstruidos a la beta de la Agents API: revisión de código, diagnóstico de CI y revisión de seguridad](https://iacompa.com/es/noticias/openai-agents-api-prebuilt-agents-code-review-ci-security)
 - [Nous Research releases Hermes Agent v1.1.0, the Marquee Release, with a plugin SDK beta and directable video](https://iacompa.com/news/nous-research-hermes-agent-1-1-marquee-release)
