@@ -53,6 +53,10 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [OpenAI adds prebuilt agents to the Agents API beta: code review, CI diagnosis and security review](https://iacompa.com/news/openai-agents-api-prebuilt-agents-code-review-ci-security)
+- [OpenAI añade agentes preconstruidos a la beta de la Agents API: revisión de código, diagnóstico de CI y revisión de seguridad](https://iacompa.com/es/noticias/openai-agents-api-prebuilt-agents-code-review-ci-security)
+- [Nous Research releases Hermes Agent v1.1.0, the Marquee Release, with a plugin SDK beta and directable video](https://iacompa.com/news/nous-research-hermes-agent-1-1-marquee-release)
+- [Nous Research lanza Hermes Agent v1.1.0, la Marquee Release, con un SDK de plugins en beta y vídeo dirigible](https://iacompa.com/es/noticias/nous-research-hermes-agent-1-1-marquee-release)
 - [Moonshot AI launches Kimi K3.2 Flash, a faster, cheaper model with a 1M-token context and image and video input](https://iacompa.com/news/moonshot-kimi-k3-2-flash-1m-context)
 - [Moonshot AI lanza Kimi K3.2 Flash, un modelo más rápido y barato con contexto de 1M de tokens y entrada de imagen y video](https://iacompa.com/es/noticias/moonshot-kimi-k3-2-flash-1m-context)
 - [OpenAI updates ChatGPT for Financial Services with GPT-6.3 Astra and Company Screeners](https://iacompa.com/news/openai-chatgpt-financial-services-gpt-6-3-astra)
