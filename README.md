@@ -53,6 +53,8 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [DeepSeek Search API adds image search: text_to_image and image_to_image at $0.75 per 1,000 requests](https://iacompa.com/news/deepseek-search-api-image-search)
+- [La DeepSeek Search API añade búsqueda de imágenes: text_to_image e image_to_image a 0,75 dólares por 1.000 solicitudes](https://iacompa.com/es/noticias/deepseek-search-api-image-search)
 - [Tencent releases Hy4.1 flash open weights: a 220B MoE model with 12B active parameters and a 1M-token context](https://iacompa.com/news/tencent-hy4-1-flash-open-weights-1m-context)
 - [Tencent publica los pesos abiertos de Hy4.1 flash: un modelo MoE de 220B con 12B de parámetros activos y contexto de 1M de tokens](https://iacompa.com/es/noticias/tencent-hy4-1-flash-open-weights-1m-context)
 - [Artificial Analysis DeepRSI v1.1: Claude Opus 5.6 leads the 48-hour agent benchmark at 1,987 Elo](https://iacompa.com/news/artificial-analysis-deeprsi-v1-1-agent-benchmark)
