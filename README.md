@@ -53,6 +53,8 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [OpenAI Codex Cloud adds live iPhone app previews: build and preview iPhone apps from your iPhone, no Xcode setup](https://iacompa.com/news/openai-codex-cloud-iphone-ipad-app-previews)
+- [OpenAI Codex Cloud añade vistas previas en vivo: crea y previsualiza apps de iPhone desde tu iPhone, sin configurar Xcode](https://iacompa.com/es/noticias/openai-codex-cloud-iphone-ipad-app-previews)
 - [DeepSeek Search API adds image search: text_to_image and image_to_image at $0.75 per 1,000 requests](https://iacompa.com/news/deepseek-search-api-image-search)
 - [La DeepSeek Search API añade búsqueda de imágenes: text_to_image e image_to_image a 0,75 dólares por 1.000 solicitudes](https://iacompa.com/es/noticias/deepseek-search-api-image-search)
 - [Tencent releases Hy4.1 flash open weights: a 220B MoE model with 12B active parameters and a 1M-token context](https://iacompa.com/news/tencent-hy4-1-flash-open-weights-1m-context)
