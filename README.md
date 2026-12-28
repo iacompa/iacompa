@@ -53,6 +53,8 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [HighLevel Managed Agents can now use Computer on CRM triggers to browse websites, fill forms and manage files](https://iacompa.com/news/highlevel-managed-agents-computer-trigger-based-automation)
+- [Los Managed Agents de HighLevel ya usan Computer con activadores del CRM para navegar sitios web, llenar formularios y gestionar archivos](https://iacompa.com/es/noticias/highlevel-managed-agents-computer-trigger-based-automation)
 - [OpenAI Codex Cloud adds live iPhone app previews: build and preview iPhone apps from your iPhone, no Xcode setup](https://iacompa.com/news/openai-codex-cloud-iphone-ipad-app-previews)
 - [OpenAI Codex Cloud añade vistas previas en vivo: crea y previsualiza apps de iPhone desde tu iPhone, sin configurar Xcode](https://iacompa.com/es/noticias/openai-codex-cloud-iphone-ipad-app-previews)
 - [DeepSeek Search API adds image search: text_to_image and image_to_image at $0.75 per 1,000 requests](https://iacompa.com/news/deepseek-search-api-image-search)
