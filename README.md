@@ -53,6 +53,10 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Google: attacker exfiltrated Gemini 4 Hydrogen and Gemini 4 Carbon code from a testing environment](https://iacompa.com/news/google-gemini-4-hydrogen-carbon-code-exfiltration)
+- [Google: un atacante exfiltró código de Gemini 4 Hydrogen y Gemini 4 Carbon desde un entorno de pruebas](https://iacompa.com/es/noticias/google-gemini-4-hydrogen-carbon-code-exfiltration)
+- [Dexmal releases DM1-Flash, a 5B open-weights robot foundation model for dexterous manipulation](https://iacompa.com/news/dexmal-dm1-flash-robot-foundation-model-open-weights)
+- [Dexmal lanza DM1-Flash, un modelo fundacional de robots de 5B con pesos abiertos para manipulación diestra](https://iacompa.com/es/noticias/dexmal-dm1-flash-robot-foundation-model-open-weights)
 - [HighLevel Managed Agents can now use Computer on CRM triggers to browse websites, fill forms and manage files](https://iacompa.com/news/highlevel-managed-agents-computer-trigger-based-automation)
 - [Los Managed Agents de HighLevel ya usan Computer con activadores del CRM para navegar sitios web, llenar formularios y gestionar archivos](https://iacompa.com/es/noticias/highlevel-managed-agents-computer-trigger-based-automation)
 - [OpenAI Codex Cloud adds live iPhone app previews: build and preview iPhone apps from your iPhone, no Xcode setup](https://iacompa.com/news/openai-codex-cloud-iphone-ipad-app-previews)
