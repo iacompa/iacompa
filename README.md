@@ -53,6 +53,12 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Alibaba Qwen releases Qwen-Audio-4 voice models: full-duplex Live, TTS and ASR in 153 languages](https://iacompa.com/news/alibaba-qwen-audio-4-live-tts-asr-voice-models)
+- [Alibaba Qwen lanza los modelos de voz Qwen-Audio-4: Live de dúplex completo, TTS y ASR en 153 idiomas](https://iacompa.com/es/noticias/alibaba-qwen-audio-4-live-tts-asr-voice-models)
+- [Alibaba Qwen releases Qwen-Image-3.5, a unified image generation and editing model built to stay consistent through 100 edits](https://iacompa.com/news/alibaba-qwen-image-3-5-generation-editing-model)
+- [Alibaba Qwen lanza Qwen-Image-3.5, un modelo unificado de generación y edición de imágenes consistente en 100 ediciones](https://iacompa.com/es/noticias/alibaba-qwen-image-3-5-generation-editing-model)
+- [Moonshot AI launches the Kimi Life Science Plugin: 20 research skills and 10+ biomedical databases in Kimi Work](https://iacompa.com/news/moonshot-kimi-life-science-plugin-research-skills)
+- [Moonshot AI lanza el Kimi Life Science Plugin: 20 habilidades de investigación y más de 10 bases de datos biomédicas en Kimi Work](https://iacompa.com/es/noticias/moonshot-kimi-life-science-plugin-research-skills)
 - [Google: attacker exfiltrated Gemini 4 Hydrogen and Gemini 4 Carbon code from a testing environment](https://iacompa.com/news/google-gemini-4-hydrogen-carbon-code-exfiltration)
 - [Google: un atacante exfiltró código de Gemini 4 Hydrogen y Gemini 4 Carbon desde un entorno de pruebas](https://iacompa.com/es/noticias/google-gemini-4-hydrogen-carbon-code-exfiltration)
 - [Dexmal releases DM1-Flash, a 5B open-weights robot foundation model for dexterous manipulation](https://iacompa.com/news/dexmal-dm1-flash-robot-foundation-model-open-weights)
