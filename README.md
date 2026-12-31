@@ -53,6 +53,8 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [Xiaomi introduces Xiaomi-Robotics-2, a generalist robot foundation model that handles 200+ tasks without fine-tuning](https://iacompa.com/news/xiaomi-robotics-2-generalist-robot-foundation-model)
+- [Xiaomi presenta Xiaomi-Robotics-2, un modelo fundacional robótico generalista que resuelve más de 200 tareas sin ajuste fino](https://iacompa.com/es/noticias/xiaomi-robotics-2-generalist-robot-foundation-model)
 - [Alibaba Qwen releases Qwen-Audio-4 voice models: full-duplex Live, TTS and ASR in 153 languages](https://iacompa.com/news/alibaba-qwen-audio-4-live-tts-asr-voice-models)
 - [Alibaba Qwen lanza los modelos de voz Qwen-Audio-4: Live de dúplex completo, TTS y ASR en 153 idiomas](https://iacompa.com/es/noticias/alibaba-qwen-audio-4-live-tts-asr-voice-models)
 - [Alibaba Qwen releases Qwen-Image-3.5, a unified image generation and editing model built to stay consistent through 100 edits](https://iacompa.com/news/alibaba-qwen-image-3-5-generation-editing-model)
