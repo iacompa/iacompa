@@ -53,6 +53,10 @@ IA Compa (IA COMPA LLC) is an AI automation agency, founded 2023. We design, bui
 
 ## AI News
 
+- [xAI launches Grok 5 in beta, its frontier model for coding and knowledge work](https://iacompa.com/news/xai-grok-5-beta-frontier-model-coding)
+- [xAI lanza Grok 5 en beta, su modelo de frontera para programación y trabajo de conocimiento](https://iacompa.com/es/noticias/xai-grok-5-beta-frontier-model-coding)
+- [Agnes 3.1 Pro and Agnes 3.1 Flash: Agnes AI releases open-weights multimodal MoE models with 1M-token context](https://iacompa.com/news/agnes-ai-agnes-3-1-pro-flash-open-weights)
+- [Agnes 3.1 Pro y Agnes 3.1 Flash: Agnes AI publica modelos MoE multimodales de pesos abiertos con contexto de 1M de tokens](https://iacompa.com/es/noticias/agnes-ai-agnes-3-1-pro-flash-open-weights)
 - [Xiaomi introduces Xiaomi-Robotics-2, a generalist robot foundation model that handles 200+ tasks without fine-tuning](https://iacompa.com/news/xiaomi-robotics-2-generalist-robot-foundation-model)
 - [Xiaomi presenta Xiaomi-Robotics-2, un modelo fundacional robótico generalista que resuelve más de 200 tareas sin ajuste fino](https://iacompa.com/es/noticias/xiaomi-robotics-2-generalist-robot-foundation-model)
 - [Alibaba Qwen releases Qwen-Audio-4 voice models: full-duplex Live, TTS and ASR in 153 languages](https://iacompa.com/news/alibaba-qwen-audio-4-live-tts-asr-voice-models)
